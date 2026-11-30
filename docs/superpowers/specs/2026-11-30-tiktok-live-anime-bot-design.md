@@ -89,7 +89,7 @@ Objetivo supuesto (propuesto por Claude, no confirmado por el usuario): ganar re
 ### 5.5b Audio
 - La pantalla reproduce una pista de música libre de derechos de fondo. Cada baile tiene su pista asignada en la configuración.
 - La voz de agradecimiento (TTS) se mezcla por encima, y la música baja de volumen mientras habla.
-- **Idioma:** español por defecto, con la frase de agradecimiento configurable (p. ej. "thank you"). Es propuesta de Claude, pendiente de confirmar.
+- **Idioma: español e inglés** (decisión del usuario). Banner y voz bilingües, p. ej. "¡Gracias, @x! Thank you!". Cada frase tiene versión ES y EN en la configuración, con voz TTS en español y en inglés. Como no se sabe el idioma de cada espectador, se usan ambos en cada agradecimiento, o se alterna (configurable).
 
 ### 5.6 Chat, entradas y "me gusta" (decisión de Claude)
 - **No se leen comentarios en voz alta.** Así se evita que alguien haga decir groserías al personaje. Como mucho, un banner breve.
