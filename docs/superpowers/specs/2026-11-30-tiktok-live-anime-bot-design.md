@@ -38,7 +38,10 @@ Objetivo supuesto (propuesto por Claude, no confirmado por el usuario): ganar re
 - **16 GB de VRAM:** los modelos de video grandes necesitan versiones cuantizadas (fp8/GGUF) y descargar parte del modelo a la RAM, lo que los 128 GB permiten.
 - **TikTok no tiene API oficial de regalos en LIVE.** TikTokLive es no oficial y depende de Euler Stream, que tiene límites en su plan gratuito. Puede romperse cuando TikTok cambie algo.
 - **Reglas de TikTok (2026)**, según fuentes secundarias, sin verificar en el texto oficial: los videos en bucle o las salas vacías cuentan como baja calidad, y condicionar el contenido a regalos "como transacción" es problemático. Hay que tener 18+ para hacer LIVE y recibir regalos.
-- Para hacer LIVE desde PC hace falta TikTok LIVE Studio (o una clave de stream para OBS), y TikTok solo los da a cuentas que cumplen requisitos.
+- Para hacer LIVE desde PC hace falta TikTok LIVE Studio (o una clave de stream para OBS), y TikTok solo los da a cuentas que cumplen requisitos. **Cuenta del usuario:** su TikTok personal, con unos 2000 seguidores (supera el mínimo habitual de 1000 para hacer LIVE). Falta comprobar en la app si ya tiene acceso a LIVE Studio.
+- **Riesgo para la cuenta personal:** si TikTok castiga el directo por "baja calidad", afecta a la cuenta personal del usuario. El usuario lo acepta al elegir esa cuenta.
+- **Música:** solo **música libre de derechos** (decisión del usuario). Los bailes se inspiran en los de tendencia, pero no usan las canciones originales.
+- **Etiqueta de IA:** TikTok pide marcar el contenido generado con IA. Se indica en el título o la descripción del LIVE (decisión de Claude).
 
 ## 4. Enfoques considerados
 
@@ -82,6 +85,11 @@ Objetivo supuesto (propuesto por Claude, no confirmado por el usuario): ganar re
 - Reposo variado y aleatorio, nunca un único bucle.
 - Reacciones también al chat y a las entradas de espectadores (saludo breve al que entra o lee un comentario), no solo a regalos.
 - El usuario supervisa el directo; no se diseña para 24/7 desatendido.
+
+### 5.5b Audio
+- La pantalla reproduce una pista de música libre de derechos de fondo. Cada baile tiene su pista asignada en la configuración.
+- La voz de agradecimiento (TTS) se mezcla por encima, y la música baja de volumen mientras habla.
+- **Idioma:** español por defecto, con la frase de agradecimiento configurable (p. ej. "thank you"). Es propuesta de Claude, pendiente de confirmar.
 
 ### 5.6 Chat, entradas y "me gusta" (decisión de Claude)
 - **No se leen comentarios en voz alta.** Así se evita que alguien haga decir groserías al personaje. Como mucho, un banner breve.
